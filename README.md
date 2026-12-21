@@ -76,7 +76,8 @@ what-if-videos/
 │                    voice, quality-gate (one skill file per job)
 ├── templates/       script, chapter-outline, posting-pack, scene-plan
 ├── docs/            ANIMATION.md, VOICE.md, QUALITY-GATE.md, PACKAGING.md,
-│                    HOOK-FORMULAS.md (21 formulas + scoring rubric)
+│                    HOOK-FORMULAS.md (21 formulas + scoring rubric),
+│                    REFERENCE-LESSONS.md (reference craft, SRT captions)
 ├── engine/          three.js scene kit (cast, sets, motion, checker, renderer)
 ├── scripts/         checker, align, timing, doctor, SFX tools
 ├── sfx/             sound-effect mixer
@@ -88,7 +89,8 @@ what-if-videos/
 
 - Long form is the product (~5-10 min, 16:9); a Short is only an optional cutdown Mark asks for.
 - Puck voice only (Charon rejected by Mark; ElevenLabs closed unless he reopens it).
-- Full quality render, captions word-synced with yellow key words, #usa and never #pinoy.
+- Full quality render, no burned-in captions in the long-form master (optional SRT
+  caption track instead), #usa and never #pinoy.
 - Quality gate before posting; never post a broken video.
 - Auto-post only with Mark's authorization, to Noxveil.
 - Science honesty: no invented facts or statistics; speculation is labelled as speculation.

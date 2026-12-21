@@ -16,12 +16,11 @@ close-up of key detail, pull-back/up ending>
 
 ### Shot 1 — 0:00-0:0X (Chapter 1)
 - **Narration:** "<voiced line(s)>"
-- **Environment:** <set, lighting/grade, background life>
+- **Environment:** <set, lighting by story state, focal colour, background life>
 - **Action:** <character action, big reaction on the beat, natural baseline>
 - **Camera:** <angle + movement; never static under explanation>
 - **Animation:** <rig/life/face/motion layers used; physics contact notes>
-- **Captions:** <1-3 word chunks, key words yellow, lower third, clear of
-  faces and key action>
+- **Captions:** <none burned in (long-form master); SRT track from alignment>
 - **SFX / music:** <real recorded CC0/CC BY effect on a visible event;
   narration clear and louder>
 - **Transition:** <hard cut on "but"/"so"/"until", or named transition>
@@ -32,7 +31,7 @@ close-up of key detail, pull-back/up ending>
 - **Action:**
 - **Camera:**
 - **Animation:**
-- **Captions:**
+- **Captions:** <none burned in; SRT only>
 - **SFX / music:**
 - **Transition:**
 

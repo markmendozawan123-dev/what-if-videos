@@ -1,5 +1,23 @@
 # Changelog
 
+## Unreleased — 2026-12-21 (reference lessons)
+
+- Added `docs/REFERENCE-LESSONS.md` from Mark's reference study
+  ("What If You Were the ONLY SOLDIER in Your Country?" by Niko and Miko,
+  23:51, ~82K views in 16h) — original application, no copying.
+- Caption rule changed for long form: **no burned-in captions in the
+  master**; narration + picture carry the story, with an optional
+  `captions.srt` track cut from the aligned timing. Burned-in captions
+  remain for Shorts / an asked-for cutdown only. Updated `SKILL.md`,
+  `AGENTS.md`, `README.md`, `docs/VOICE.md`, `docs/QUALITY-GATE.md`,
+  `skills/voice.md`, `skills/quality-gate.md`, scene-plan template.
+- Craft baked in: second-person narration ~145-165 wpm, short sentences,
+  repeated motifs; lighting by story state; colour as narrative label
+  (desaturated backgrounds, one saturated focal colour); camera economy;
+  small hero vs large opponent/crowd; chapters every 40-90s
+  (question-reversal-cost); reuse one main location; simple readable
+  effects; silence/pauses for emphasis, voice in front.
+
 ## Unreleased — 2026-12-21 (doctor fix)
 
 - Fixed `scripts/doctor.py`: it test-rendered `shorts/hammock`

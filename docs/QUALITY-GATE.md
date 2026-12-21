@@ -1,6 +1,6 @@
 # Quality gate
 
-Mark's rule (2026-12-19): **render clean, captions match the voiceover, no
+Mark's rule (2026-12-19): **render clean, SRT caption track matches the voiceover, no
 bugs/freezes — fix first, never post a broken video to keep a schedule
 moving.** The agent auto-checks and auto-approves against this gate; Mark
 only steps in for choices only he can make (topic, voice change, posting
@@ -26,8 +26,9 @@ cost/clock across chapters.
 
 - Puck only, one generation, cleaned to -16 LUFS (`docs/VOICE.md`).
 - Voice starts by ~0.10s; aligned word timings exist (`words.json`).
-- Checker re-run with timing: pacing in range, captions will match the
-  voiceover word for word because they are cut from the alignment.
+- Checker re-run with timing: pacing ~145-165 wpm, `captions.srt` will
+  match the voiceover word for word because it is cut from the alignment.
+  No burned-in captions in the long-form master.
 
 ## Gate 3 — Scene (before render)
 
@@ -50,7 +51,8 @@ Then review stills (contact sheets via `scripts/sheet.py` /
 `scripts/shotsheet.py`) for: framing in 16:9, wind turbine easter egg
 visible outdoors (or through a window indoors), physics contact, background
 life (vendors at stalls, passersby — secondary, never stealing action),
-captions clear of faces and key action. For a one-off outside an authorized
+no burned-in captions in the master (SRT track instead), lighting by
+story state and one saturated focal colour (see `REFERENCE-LESSONS.md`). For a one-off outside an authorized
 queue, show Mark stills and get his go before the long render.
 
 ## Gate 4 — Render integrity
@@ -72,11 +74,11 @@ python3 scripts/framecheck.py videos/<topic>/out/<topic>.mp4 <outdir>
 
 Contact sheets at 6 fps (look at EVERY sheet, every cut), dead-shot
 detection (picture barely changing >1.2s), length/cut-rate numbers. Watch
-for freezes, clipping, floating props, caption drift. Passing the numbers
+for freezes, clipping, floating props, or burned-in caption text. Passing the numbers
 is the floor, not the bar.
 
 Final checklist before any post:
-- [ ] Captions match the voiceover word for word, key words yellow.
+- [ ] No burned-in captions in master; `captions.srt` matches voiceover word for word.
 - [ ] Narration clear and louder than music/SFX; every sound matches a
       visible event; CC BY credits in the description.
 - [ ] Title/thumbnail/description/chapters/tags exact from the posting pack

@@ -59,8 +59,12 @@ python3 scripts/check_script.py videos/<topic> --long
 ```
 
 - Voice must start by ~0.10s; trim leading silence and re-align if needed.
-- Captions are cut from the aligned words: 1-3 word chunks, bold white,
-  black outline, key words yellow, lower third of the 16:9 frame.
+- No burned-in captions in the long-form master (see
+  `docs/REFERENCE-LESSONS.md`). Cut an optional `captions.srt` track from
+  the aligned words instead; it must match the voiceover word for word.
+  Burned-in captions are only for Shorts / an asked-for cutdown.
+- Narration pace ~145-165 wpm, second person, short sentences, motifs
+  repeated; silence/pauses before reveals for emphasis.
 - Shots cut on the voice timing; every chapter boundary lands on a real
   narration beat, and chapter timestamps in the posting pack come from the
   aligned timing, not estimates.

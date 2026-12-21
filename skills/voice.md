@@ -35,8 +35,8 @@ Parent rules live in `../SKILL.md`; full pipeline and exact ffmpeg chain in
    python3 scripts/timing.py videos/<topic> --words videos/<topic>/words.json
    python3 scripts/check_script.py videos/<topic> --long
    ```
-5. Captions are cut from the alignment (1-3 word chunks, bold white, black
-   outline, key words yellow, lower third of the 16:9 frame) so they match
-   the voiceover word for word. Narration stays clear and louder than
+5. No burned-in captions in the long-form master; cut an optional
+   `captions.srt` track from the alignment so it matches the voiceover
+   word for word (see `../docs/REFERENCE-LESSONS.md`). Pace ~145-165 wpm. Narration stays clear and louder than
    music/SFX; mix before the final render. Record voice file, duration, and
    word count in the topic's `NOTES.md`.

@@ -34,8 +34,17 @@ another creator's content, characters, jokes, setting, or wording.
   loudness normalize to -16 LUFS (Mark's polish standard, 2026-12-21).
 - **Full quality render always:** long form 1920x1080 (an optional cutdown, if Mark asks for
   one, is 1080x1920). Never trade quality for speed (no upscales) without asking.
-- **Quality gate before posting** (Mark, 2026-12-19): render clean, captions match the voiceover,
-  no bugs/freezes. Fix first; never post a broken video to keep a schedule moving.
+- **Quality gate before posting** (Mark, 2026-12-19): render clean, SRT caption track matches
+  the voiceover, no bugs/freezes. Fix first; never post a broken video to keep a schedule moving.
+- **No burned-in captions in the long-form master** (reference lesson, 2026-12-21; see
+  `docs/REFERENCE-LESSONS.md`): narration + picture carry the story. Ship an optional
+  `captions.srt` track cut from the aligned timing instead. Burned-in word-synced captions
+  are only for Shorts / an asked-for vertical cutdown.
+- **Reference craft** (`docs/REFERENCE-LESSONS.md`): second-person narration ~145-165 wpm,
+  short sentences, repeated motifs; lighting by story state; colour as narrative label
+  (desaturated backgrounds, one saturated focal colour); camera economy; small hero vs
+  large opponent/crowd; chapters every 40-90s as question-reversal-cost; reuse one main
+  location; simple readable effects; silence/pauses for emphasis, voice in front.
 - **Hashtags:** always **#usa**, never **#pinoy** on YouTube posts (bigger audience).
 - **Wind turbine easter egg:** a slowly turning wind turbine silhouette in the background of every
   outdoor video, and through a window indoors where it fits. Verify it is visible in the stills.
@@ -87,7 +96,8 @@ another creator's content, characters, jokes, setting, or wording.
 
 Per-job skills in `skills/` (hook-scoring, script-writing, packaging,
 retention, voice, quality-gate) distill the steps below; fill-in templates
-in `templates/`; hook patterns and scoring in `docs/HOOK-FORMULAS.md`.
+in `templates/`; hook patterns and scoring in `docs/HOOK-FORMULAS.md`;
+reference craft lessons in `docs/REFERENCE-LESSONS.md`.
 This file remains the parent rulebook if anything conflicts.
 
 ## 1. Pick the scenario
@@ -140,8 +150,9 @@ that kind of premise into chapters, do not produce it as a standalone Short):
 - **The ending answers the title, pays the open loop, and loops to the opening image** (same
   place/person, transformed), or lands a threshold/edge-case test. No summary, no CTA in the
   video itself.
-- Length: ~700-1400 words (~5-10 min at Puck pace). Write for the ear: short spoken sentences,
-  no colons, dashes, or brackets in voiced lines.
+- Length: ~700-1400 words (~5-10 min at Puck pace). Write for the ear: second person,
+  ~145-165 wpm, short spoken sentences, repeated motifs, no colons, dashes, or brackets
+  in voiced lines. Chapter beats every 40-90s: question, reversal, cost.
 - Run `python3 scripts/check_script.py videos/<topic> --long` until OK.
 - Optional cutdown (only if Mark asks, after the long form is finished): derive a 115-140 word
   vertical Short from the strongest chapter; it is a trailer for the long form, never a
@@ -168,9 +179,11 @@ approved it; still surface the first voice of any new series plainly in the stag
 One scene file per video (`engine/<topic>.js` + `<topic>-shots.js` + `<topic>.html`), built on
 the shared kit: `rig.js` (MakeHuman cast), `life.js` (idle/blink/gaze), `face.js`, `motion.js`
 (mocap clips), `moves.js`, `stage.js` (lighting/camera), `street.js`/`house.js`/`props.js`
-(sets), `fx.js`, `check.js` (frame checker). Cut every shot on the voice timing; captions are
-word-synced, bold, white with black outline, key words highlighted yellow, 1-3 word chunks
-centred in the lower third of the 16:9 frame, clear of faces and the key action. The scenario's world must visibly change as the ladder
+(sets), `fx.js`, `check.js` (frame checker). Cut every shot on the voice timing. The
+long-form master has NO burned-in captions; generate `captions.srt` from the aligned
+timing as the optional caption track. Light by story state, colour as narrative label,
+camera economy, small hero vs large opponent/crowd (see `docs/REFERENCE-LESSONS.md`).
+The scenario's world must visibly change as the ladder
 climbs — each rung looks different from the last, not the same set with extras bolted on.
 Run the checker until 0 unexplained problems; review stills for framing, the wind turbine
 easter egg, physics contact, and background life. For a one-off video outside an authorized
@@ -197,12 +210,14 @@ engine first (`scripts/engine_hash.py`); never edit engine files mid-render. Rep
 chunks done/total with a labeled estimate range, never a firm finish time.
 
 ## 9. Quality gate
-Framecheck the finished file; watch for freezes, clipping, floating props, caption drift.
-Captions must match the voiceover word for word. Fix first; never post a broken video.
+Framecheck the finished file; watch for freezes, clipping, floating props. Confirm no
+burned-in captions in the master and that `captions.srt` matches the voiceover word for
+word. Fix first; never post a broken video.
 
 ## 10. Post (only with Mark's authorization)
 Duplicate-check the channel first (Content > Videos, plus NOTES.md and any queue file)
-to avoid double-upload races. Post Public, not made for kids, exact pack title/description/tags.
+to avoid double-upload races. Post Public, not made for kids, exact pack title/description/tags; upload `captions.srt`
+as the caption track when available.
 Post the pinned-comment question as a comment (pinning needs Mark's one-time YouTube
 verification). Record the URL in NOTES.md and `topics.md`; report the link to Mark.
 
