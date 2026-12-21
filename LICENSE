@@ -1,0 +1,31 @@
+What If Videos — Long Form Engine
+Copyright (c) 2026 Mark. All rights reserved, except as allowed below.
+
+WHAT IS MARK'S
+This package's own work — SKILL.md, README.md, AGENTS.md, CHANGELOG.md,
+topics.md, docs/, scripts/check_script.py, and the example scripts/outlines —
+was created for Mark's channel Noxveil (@Nox_Clips3000) and is auto-worked by
+his AI agent. The videos, scripts, voiceovers, renders, thumbnails, and
+sounds made with it are Mark's, including for monetised channels. Nobody else
+may sell this package or claim its videos as their own.
+
+THE ENGINE KIT (engine/, helper scripts, sfx/mix.py)
+The 3D engine kit is adapted for Mark's own use from the "How You Invented"
+skill by Tenax (@tenaxtime), under its licence: free to download, install,
+use, and change for your own videos, including letting an AI assistant edit
+it while making your videos; not to be sold or republished anywhere other
+than GitHub (forking on GitHub is fine). That licence, not this one, governs
+those engine files. If this package is published on GitHub, keep this
+attribution and do not charge for access to it.
+
+THIRD-PARTY ASSETS
+The bundled 3D people, textures, sky, motion capture, and three.js are other
+people's work under their own licences (CC0, MIT), listed in CREDITS.md.
+Those licences apply to them and travel with the files. Sound effects are
+not bundled; they are downloaded per video from Freesound under CC0 or
+CC BY, and CC BY picks are credited in the video description.
+
+NO WARRANTY
+IT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE
+AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM
+ITS USE.

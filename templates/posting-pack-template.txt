@@ -1,0 +1,32 @@
+TITLE
+What If You ...? <emoji>
+
+THUMBNAIL TEXT
+3-4 WORDS
+
+DESCRIPTION
+What If You ...? <emoji>
+<hook: the scenario + the open loop, 1-2 lines>
+<what the chapters escalate through, no spoilers of the payoff>
+
+CHAPTERS
+0:00 <chapter 1 title>
+<timestamps from aligned voice timing, one per chapter — never estimates>
+
+#whatif #usa #animation <2-4 scenario tags>
+
+TAGS
+what if, <exact title phrase>, <scenario keywords>, animated story, 3d animation
+
+PINNED COMMENT
+<a question viewers can answer from their own life> 👇
+
+CREDITS (only if CC BY assets were used)
+<credit lines from scripts/sfx_pick.py / CREDITS.md>
+
+---
+Rules: #usa always, #pinoy never, no #shorts on long form. Description
+first line repeats the title wording. Thumbnail text complements the title,
+never repeats it. Post only with Mark's authorization, to Noxveil
+(@Nox_Clips3000), after the quality gate and duplicate check.
+See docs/PACKAGING.md and skills/packaging.md.

@@ -1,0 +1,28 @@
+# Dependencies (reinstall with: cd engine && npm install)
+node_modules/
+
+# Render output and chunk scratch (resumable chunks live here during a render)
+videos/*/out/
+*.part
+
+# Generated voice/audio intermediates (finals recorded in NOTES.md)
+videos/*/voice-raw.wav
+sfx/src/
+sfx/cuts/
+
+# Checker / framecheck scratch
+*.check.json
+check.json
+framecheck/
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store
+
+# Never commit credentials or local env
+.env
+*.env
+
+# Doctor test-render output
+videos/doctor/
